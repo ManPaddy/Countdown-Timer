@@ -5,7 +5,7 @@ import './styles.css';
 import React, { useEffect, useState } from 'react';
 
 import FlipClockCountdown from '@leenguyen/react-flip-clock-countdown';
-import Logo from '../src/assets/trashlogo2.png';
+import Logo from '../src/assets/trashlogo4.png';
 import VideoBg from '../src/assets/video.mp4';
 
 const App = () => {
